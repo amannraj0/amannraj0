@@ -19,7 +19,7 @@ edges = [("KVRaft", "TatkalRush"), ("TatkalRush", "PR Pilot"), ("PR Pilot", "Reg
 
 labels = "".join(nodes) + "Hi, I'm Aman Raj"
 fonts = face("Unbounded", "Aman Raj", "Unb", 800) + face("InterSemi", "Full-stack + ML engineer", "InterSemi", 600) + face(
-    "Mono", "Hi, I'm B.Tech CSE at BIT Mesra · systems, AI, ML and data " + labels + "0123456789/", "Mono")
+    "Mono", "Hi, I'm B.Tech CSE at BIT Mesra · systems, AI and ML " + labels + "0123456789/", "Mono")
 
 css = f"""{fonts}
 .dot{{fill:{LINE}}}
