@@ -10,15 +10,16 @@ MINT, VIOLET, AMBER, CORAL, SKY = "#43e5a0", "#9b8cff", "#ffbf4d", "#ff6f91", "#
 nodes = {  # project: (x, y, colour)
     "KVRaft": (760, 92, MINT), "TatkalRush": (905, 70, AMBER), "PR Pilot": (1060, 112, VIOLET),
     "RegCopilot": (1110, 232, SKY), "FraudShield": (960, 286, CORAL), "Tez": (815, 252, AMBER),
-    "BITStruq": (930, 172, MINT),
+    "BITStruq": (930, 172, MINT), "ShopLens": (1138, 160, SKY),
 }
 edges = [("KVRaft", "TatkalRush"), ("TatkalRush", "PR Pilot"), ("PR Pilot", "RegCopilot"), ("RegCopilot", "FraudShield"),
          ("FraudShield", "Tez"), ("Tez", "KVRaft"), ("BITStruq", "KVRaft"), ("BITStruq", "PR Pilot"), ("BITStruq", "FraudShield"),
-         ("BITStruq", "TatkalRush"), ("BITStruq", "RegCopilot"), ("BITStruq", "Tez")]
+         ("BITStruq", "TatkalRush"), ("BITStruq", "RegCopilot"), ("BITStruq", "Tez"),
+         ("ShopLens", "PR Pilot"), ("ShopLens", "RegCopilot"), ("ShopLens", "BITStruq")]
 
 labels = "".join(nodes) + "Hi, I'm Aman Raj"
 fonts = face("Unbounded", "Aman Raj", "Unb", 800) + face("InterSemi", "Full-stack + ML engineer", "InterSemi", 600) + face(
-    "Mono", "Hi, I'm B.Tech CSE at BIT Mesra · systems, AI and ML " + labels + "0123456789/", "Mono")
+    "Mono", "Hi, I'm B.Tech CSE at BIT Mesra · systems, AI, ML and data " + labels + "0123456789/", "Mono")
 
 css = f"""{fonts}
 .dot{{fill:{LINE}}}

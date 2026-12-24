@@ -1,4 +1,5 @@
-import asyncio, json
+import asyncio, json, sys
+ONLY = set(sys.argv[1:])  # optional: render only these slugs
 from playwright.async_api import async_playwright
 F = "/tmp/pf/node_modules"
 P = [
@@ -23,6 +24,9 @@ P = [
  dict(slug="bitstruq", name="BITStruq", kind="Full-stack", accent="#2dd4bf",
       what="A study workspace: SQL sandbox with auto-checked answers, 80 CI-tested programs in 4 languages, a code runner and an AI tutor.",
       chips=["80/80 programs tested", "Playwright e2e", "Vercel + Neon"], stack="React · TypeScript · FastAPI · Postgres"),
+ dict(slug="shoplens", name="ShopLens", kind="Data analytics", accent="#4f9dff",
+      what="Where does an online marketplace lose its customers? 20 SQL queries on 99k real Olist orders: cohorts, RFM, CLV, funnel, delivery.",
+      chips=["3% ever reorder", "Same SQL: DuckDB + Postgres", "Live dashboard + memo"], stack="SQL · DuckDB · PostgreSQL · Plotly"),
 ]
 CSS = f"""
 @font-face{{font-family:Unb;src:url(file://{F}/@fontsource/unbounded/files/unbounded-latin-700-normal.woff2)}}
@@ -45,6 +49,7 @@ async def main():
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={"width": 900, "height": 400}, device_scale_factor=2)
         for c in P:
+            if ONLY and c['slug'] not in ONLY: continue
             html = f"""<html><head><style>{CSS}</style></head><body><div class="card" style="--a:{c['accent']}"><div class="bar"></div>
 <div class="kind">{c['kind']}</div><h1>{c['name']}</h1><p>{c['what']}</p>
 <div class="chips">{''.join(f'<span class="chip">{x}</span>' for x in c['chips'])}</div><div class="stack">{c['stack']}</div></div></body></html>"""

@@ -1,4 +1,4 @@
-<a href="https://www.linkedin.com/in/aman-raj-a46aa431b"><img src="assets/header.svg" width="100%" alt="Aman Raj: full-stack + ML engineer, B.Tech CSE at BIT Mesra. An animated network connects seven projects."></a>
+<a href="https://www.linkedin.com/in/aman-raj-a46aa431b"><img src="assets/header.svg" width="100%" alt="Aman Raj: full-stack + ML engineer, B.Tech CSE at BIT Mesra. An animated network connects eight projects."></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
@@ -59,6 +59,12 @@ I'm a **B.Tech CSE student at BIT Mesra** who likes building things all the way 
       <p align="center"><a href="https://bit-struq.vercel.app"><b>Live site</b></a> &nbsp;|&nbsp; <a href="https://github.com/amannraj0/BITStruq">Code</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/amannraj0/ShopLens"><img src="assets/card-shoplens.png" alt="ShopLens: e-commerce growth analytics on 99k real Olist orders with cohorts, RFM, CLV and funnel in SQL"></a>
+      <p align="center"><a href="https://amannraj0.github.io/ShopLens/"><b>Live dashboard</b></a> &nbsp;|&nbsp; <a href="https://github.com/amannraj0/ShopLens">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>What every project includes</h3>
       <ul>
         <li>🌐 A <b>live deployment</b> you can try in the browser</li>
@@ -67,7 +73,7 @@ I'm a **B.Tech CSE student at BIT Mesra** who likes building things all the way 
         <li>🔐 Secrets only in environment variables, input validation and rate limits</li>
         <li>📖 A README with architecture diagrams and an <b>interviewer Q&amp;A</b></li>
       </ul>
-      <p>Start with whichever matches the role: <b>SDE</b> → KVRaft, TatkalRush · <b>AI engineering</b> → PR Pilot, RegCopilot · <b>ML</b> → FraudShield, Tez · <b>full-stack</b> → BITStruq.</p>
+      <p>Start with whichever matches the role: <b>SDE</b> → KVRaft, TatkalRush · <b>AI engineering</b> → PR Pilot, RegCopilot · <b>ML</b> → FraudShield, Tez · <b>data analysis</b> → ShopLens · <b>full-stack</b> → BITStruq.</p>
     </td>
   </tr>
 </table>
